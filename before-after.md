@@ -1,4 +1,15 @@
 # 🔄 Before/After Prompt Case Studies – CRISP-E Transformations  
+## 🎯 Why This File Matters
+
+Many prompts fail not because AI is weak — but because the **instruction is vague**.
+
+This file shows how I transform common, unclear prompts into high-performance CRISP-E prompts that:
+- Improve AI output quality
+- Solve real business problems
+- Are ready to deploy in startups, SaaS tools, support workflows, and content teams
+
+This is not prompt theory — it's prompt **execution.**
+
 See how vague prompts turn into powerful, performance-driven instructions with the CRISP-E method.
 
 ---
@@ -119,3 +130,5 @@ Should generate replies or booked demos. No spam tone.
 ✅ Personal, persuasive, clean CTA.
 
 ---
+
+📁 Back to full prompt portfolio → https://github.com/ragaharshithab/prompt-portfolio
